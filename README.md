@@ -12,13 +12,29 @@ The toolkit shows height / floor area ratio (FAR), floor space rent, and land re
 
 Start with the **[illustrated showcase](SHOWCASE/README.md)** to see example experiments, figures, and downloadable tables. The **[experimental browser simulator](web/simulator.html)** runs the faster paper-parameterization model directly in a modern browser, without a Python installation or calculation server. The **[codebook](documentation/CODEBOOK.pdf)** explains the equilibrium conditions, inversion, and numerical algorithms, including pseudocode for the optional empirical calibration.
 
-**Citation requirement**
+## How to cite
 
-Use of this toolkit is subject to citing **Ahlfeldt, Baum-Snow, and Jedwab, *The Skyscraper Revolution: Global Economic Development and Land Savings*. *The Review of Economic Studies*, forthcoming.**
+### Article
 
-To cite the software itself, use the following reference. Include the release tag or commit hash you used if you want to identify the exact version.
+Please cite the accompanying article when using the toolkit.
 
-> Ahlfeldt, Gabriel M., Nathaniel Baum-Snow, and Rémi Jedwab. 2026. *Toolkit for The Skyscraper Revolution (ABSJ2027).* Research software, development version. [GitHub repository](https://github.com/Ahlfeldt/ABSJ2027-toolkit).
+Ahlfeldt, Gabriel M., Nathaniel Baum-Snow, and Rémi Jedwab (forthcoming). “The Skyscraper Revolution: Global Economic Development and Land Savings.” *The Review of Economic Studies*.
+
+### Software
+
+> Ahlfeldt, Gabriel M., Nathaniel Baum-Snow, and Rémi Jedwab (2026). *Toolkit for The Skyscraper Revolution (ABSJ2027)* (Development version) [Computer software]. https://github.com/Ahlfeldt/ABSJ2027-toolkit
+
+```bibtex
+@misc{AhlfeldtBaumSnowJedwab2026Toolkit,
+  author = {Ahlfeldt, Gabriel M. and Baum-Snow, Nathaniel and Jedwab, Rémi},
+  title  = {Toolkit for The Skyscraper Revolution ({ABSJ2027})},
+  year   = {2026},
+  url    = {https://github.com/Ahlfeldt/ABSJ2027-toolkit},
+  note   = {Computer software, development version}
+}
+```
+
+Include the release tag or commit hash to identify the exact version used.
 
 **How this toolkit differs from related toolkits**
 
