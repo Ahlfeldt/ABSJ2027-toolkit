@@ -16,6 +16,10 @@ Start with the **[illustrated showcase](SHOWCASE/README.md)** to see example exp
 
 Use of this toolkit is subject to citing **Ahlfeldt, Baum-Snow, and Jedwab, *The Skyscraper Revolution: Global Economic Development and Land Savings*. *The Review of Economic Studies*, forthcoming.**
 
+To cite the software itself, use the following reference. Include the release tag or commit hash you used if you want to identify the exact version.
+
+> Ahlfeldt, Gabriel M., Nathaniel Baum-Snow, and Rémi Jedwab. 2026. *Toolkit for The Skyscraper Revolution (ABSJ2027).* Research software, development version. [GitHub repository](https://github.com/Ahlfeldt/ABSJ2027-toolkit).
+
 **How this toolkit differs from related toolkits**
 
 This toolkit complements two earlier urban-model toolkits while addressing a different set of questions:
